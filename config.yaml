@@ -350,57 +350,11 @@ repositories:
       acapy-contributors: triage
       security-managers: read
     visibility: public
-  - name: askar
-    teams:
-      askar-admins: admin
-      askar-maintainers: maintain
-      security-managers: read
-  - name: askar-wrapper-javascript
-    teams:
-      askar-wrapper-javascript-admins: admin
-      askar-admins: admin
-      askar-wrapper-javascript-maintainers: maintain
-      askar-maintainers: maintain
-      security-managers: read
-    visibility: public
-  - name: credo-ts
-    teams:
-      credo-admins: admin
-      credo-maintainers: maintain
-      security-managers: read
-    visibility: public
-  - name: credo-ts-docs
-    teams:
-      credo-admins: admin
-      credo-maintainers: maintain
-      security-managers: read
-    visibility: public
-  - name: credo-ts-ext
-    teams:
-      credo-admins: admin
-      credo-maintainers: maintain
-      security-managers: read
-    visibility: public
-  - name: credo-ts-didcomm-ext
-    teams:
-      credo-admins: admin
-      credo-maintainers: maintain
-      security-managers: read
-    visibility: public
   - name: didcomm-mediator-service
     teams:
       didcomm-admins: admin
       didcomm-committers: maintain
       didcomm-contributors: read
-      security-managers: read
-    visibility: public
-  - name: didcomm-mediator-credo
-    teams:
-      credo-admins: admin
-      credo-maintainers: maintain
-      didcomm-mediator-credo-maintainers: maintain
-      didcomm-mediator-credo-admin: admin
-      didcomm-committers: write
       security-managers: read
     visibility: public
   - name: didcomm-mediator-socketdock
