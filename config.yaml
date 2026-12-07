@@ -242,11 +242,6 @@ teams:
       - stare893
       - stefan-kauhaus
       - swcurran
-  - name: vcx-maintainers
-    maintainers:
-      - gmulhearn
-    members:
-      - dc-anon
 repositories:
   - name: .github
     teams:
@@ -448,10 +443,4 @@ repositories:
       owl-akrida-admins: admin
       owl-akrida-committers: maintain
       security-managers: read
-    visibility: public
-  - name: vcx
-    teams:
-      bots: maintain
-      security-managers: read
-      vcx-maintainers: maintain
     visibility: public
