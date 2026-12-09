@@ -83,35 +83,6 @@ teams:
       - genaris
       - hacdias
       - rmlearney-digicatapult
-  - name: didcomm-admins
-    maintainers:
-      - dbluhm
-    members:
-      - WadeBarnes
-      - TimoGlastra
-      - andrewwhitehead
-      - swcurran
-  - name: didcomm-committers
-    maintainers:
-      - swcurran
-    members:
-      - andrewwhitehead
-      - TimoGlastra
-      - WadeBarnes
-      - dbluhm
-      - esune
-      - ianco
-      - jamshale
-      - TheTechmage
-  - name: didcomm-contributors
-    maintainers:
-      - swcurran
-    members:
-      - WadeBarnes
-      - dbluhm
-      - esune
-      - ianco
-      - jamshale
   - name: digital-wallet-and-agent-overviews-sig-maintainers
     maintainers:
       - cre8
@@ -296,20 +267,6 @@ repositories:
       acapy-admins: admin
       acapy-committers: maintain
       acapy-contributors: triage
-      security-managers: read
-    visibility: public
-  - name: didcomm-mediator-service
-    teams:
-      didcomm-admins: admin
-      didcomm-committers: maintain
-      didcomm-contributors: read
-      security-managers: read
-    visibility: public
-  - name: didcomm-mediator-socketdock
-    teams:
-      didcomm-admins: admin
-      didcomm-committers: maintain
-      didcomm-contributors: read
       security-managers: read
     visibility: public
   - name: digital-wallet-and-agent-overviews-sig
