@@ -14,26 +14,21 @@ teams:
       - andrewwhitehead
       - TimoGlastra
       - WadeBarnes
-      - amanji
-      - chumbert
-      - dbluhm
       - esune
-      - ianco
       - jamshale
       - ff137
       - thiagoromanos
       - PatStLouis
       - loneil
       - Gavinok
+      - weiiv
+      - timbl-ont
   - name: acapy-contributors
     maintainers:
       - swcurran
     members:
       - WadeBarnes
-      - Jsyro
-      - dbluhm
       - esune
-      - ianco
       - jamshale
       - TheTechmage
       - loneil
