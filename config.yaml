@@ -15,13 +15,6 @@ teams:
   - name: digital-wallet-and-agent-overviews-sig-admins
     maintainers:
       - cre8
-  - name: helm-charts-admins
-    maintainers:
-      - esune
-    members:
-      - WadeBarnes
-      - swcurran
-      - i5okie
   - name: lf-employees-pmo
     maintainers:
       - ryjones
@@ -101,12 +94,6 @@ repositories:
   - name: governance
     teams:
       lf-employees: maintain
-      security-managers: read
-      tac: maintain
-    visibility: public
-  - name: helm-charts
-    teams:
-      helm-charts-admins: admin
       security-managers: read
       tac: maintain
     visibility: public
