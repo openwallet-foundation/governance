@@ -1,68 +1,7 @@
 teams:
-  - name: acapy-admins
-    maintainers:
-      - swcurran
-    members:
-      - WadeBarnes
-      - TimoGlastra
-      - andrewwhitehead
-      - esune
-  - name: acapy-committers
-    maintainers:
-      - swcurran
-    members:
-      - andrewwhitehead
-      - TimoGlastra
-      - WadeBarnes
-      - esune
-      - jamshale
-      - ff137
-      - thiagoromanos
-      - PatStLouis
-      - loneil
-      - Gavinok
-      - weiiv
-      - timbl-ont
-  - name: acapy-contributors
-    maintainers:
-      - swcurran
-    members:
-      - WadeBarnes
-      - esune
-      - jamshale
-      - TheTechmage
-      - loneil
-      - Gavinok
-  - name: acapy-me-maintainers
-    maintainers:
-      - swcurran
-    members:
-      - Athan13
-      - dbluhm
-      - esune
   #  - name: architecture-sig-maintainers
   #    maintainers:
   #      - ryjones
-  - name: bifold-wallet-admins
-    maintainers:
-      - jleach
-      - cvarjao
-      - bryce-mcmath
-  - name: bifold-wallet-maintainers
-    maintainers:
-      - jleach
-      - bryce-mcmath
-      - al-rosenthal
-    members:
-      - amanji
-      - cvarjao
-      - fc-santos
-      - jcdrouin21
-      - KjartanE
-      - MacDeluca
-      - MosCD3
-      - LippaC-OPS
-      - thiagoromanos
   - name: bots
     maintainers:
       - ryjones
@@ -128,57 +67,6 @@ teams:
       - hanluOMH
       - TheBlackBit
       - justinbrickell
-  - name: owl-agent-test-harness-admins
-    maintainers:
-      - nodlesh
-      - swcurran
-  - name: owl-agent-test-harness-committers
-    maintainers:
-      - swcurran
-      - PatStLouis
-    members:
-      - KimEbert42
-      - AmarjeetAkv
-      - jamshale
-      - gmulhearn
-      - genaris
-      - WadeBarnes
-      - usingtechnology
-      - mirgee
-      - Jsyro
-      - lauravuo
-      - tdiesler
-      - ianco
-      - nodlesh
-  - name: owl-akrida-admins
-    maintainers:
-      - KimEbert42
-    members:
-      - swcurran
-      - nodlesh
-  - name: owl-akrida-committers
-    maintainers:
-      - KimEbert42
-    members:
-      - nodlesh
-      - AmarjeetAkv
-      - anwalker293
-      - loneil
-      - GHkrishna
-      - PatStLouis
-      - dbluhm
-  - name: owl-mobile-wallet-test-harness-admins
-    maintainers:
-      - nodlesh
-      - al-rosenthal
-  - name: owl-mobile-wallet-test-harness-committers
-    maintainers:
-      - nodlesh
-      - al-rosenthal
-    members:
-      - AmarjeetAkv
-      - KimEbert42
-      - PatStLouis
   - name: safe-wallet-sig-maintainers
     maintainers:
       - skounis
@@ -203,21 +91,6 @@ repositories:
     teams:
       security-managers: read
       tac: maintain
-    visibility: public
-  - name: acapy-controllers
-    teams:
-      acapy-admins: admin
-      acapy-committers: maintain
-      acapy-contributors: read
-      security-managers: read
-    visibility: public
-  - name: acapy-minimal-example
-    teams:
-      acapy-admins: admin
-      acapy-committers: maintain
-      acapy-contributors: read
-      acapy-me-maintainers: maintain
-      security-managers: read
     visibility: public
   - name: digital-wallet-and-agent-overviews-sig
     teams:
@@ -295,24 +168,6 @@ repositories:
       lf-employees: maintain
       security-managers: read
     visibility: private
-  - name: owl
-    teams:
-      owl-mobile-wallet-test-harness-admins: admin
-      owl-mobile-wallet-test-harness-committers: write
-      owl-agent-test-harness-admins: admin
-      owl-agent-test-harness-committers: write
-      owl-akrida-admins: admin
-      owl-akrida-committers: write
-      security-managers: read
-    visibility: public
-  - name: owl-mobile-wallet-test-harness
-    teams:
-      bifold-wallet-admins: admin
-      bifold-wallet-maintainers: maintain
-      owl-mobile-wallet-test-harness-admins: admin
-      owl-mobile-wallet-test-harness-committers: maintain
-      security-managers: read
-    visibility: public
   - name: project-proposals
     teams:
       security-managers: read
