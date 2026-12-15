@@ -68,16 +68,6 @@ teams:
       - ryjones
     members:
       - owf-bot
-  - name: credo-maintainers
-    maintainers:
-      - jakubkoci
-      - TimoGlastra
-    members:
-      - auer-martin
-      - berendsliedrecht
-      - genaris
-      - hacdias
-      - rmlearney-digicatapult
   - name: digital-wallet-and-agent-overviews-sig-maintainers
     maintainers:
       - cre8
@@ -214,20 +204,6 @@ repositories:
       security-managers: read
       tac: maintain
     visibility: public
-  - name: acapy
-    teams:
-      acapy-admins: admin
-      acapy-committers: maintain
-      acapy-contributors: read
-      security-managers: read
-    visibility: public
-  - name: acapy-plugins
-    teams:
-      acapy-admins: admin
-      acapy-committers: maintain
-      acapy-contributors: read
-      security-managers: read
-    visibility: public
   - name: acapy-controllers
     teams:
       acapy-admins: admin
@@ -241,27 +217,6 @@ repositories:
       acapy-committers: maintain
       acapy-contributors: read
       acapy-me-maintainers: maintain
-      security-managers: read
-    visibility: public
-  - name: acapy-tools
-    teams:
-      acapy-admins: admin
-      acapy-committers: maintain
-      acapy-contributors: read
-      security-managers: read
-    visibility: public
-  - name: acapy-endorser-service
-    teams:
-      acapy-admins: admin
-      acapy-committers: maintain
-      acapy-contributors: read
-      security-managers: read
-    visibility: public
-  - name: acapy-vc-authn-oidc
-    teams:
-      acapy-admins: admin
-      acapy-committers: maintain
-      acapy-contributors: triage
       security-managers: read
     visibility: public
   - name: digital-wallet-and-agent-overviews-sig
@@ -377,22 +332,5 @@ repositories:
     teams:
       lf-employees: maintain
       lf-employees-pmo: maintain
-      security-managers: read
-    visibility: public
-  - name: owl-agent-test-harness
-    teams:
-      acapy-committers: maintain
-      bots: maintain
-      credo-maintainers: maintain
-      owl-agent-test-harness-admins: admin
-      owl-agent-test-harness-committers: maintain
-      security-managers: read
-    visibility: public
-  - name: owl-akrida
-    teams:
-      acapy-committers: maintain
-      credo-maintainers: maintain
-      owl-akrida-admins: admin
-      owl-akrida-committers: maintain
       security-managers: read
     visibility: public
